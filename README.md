@@ -31,3 +31,11 @@ These links open the original Google Drive captures. Access depends on their sha
 ## Case record
 
 Use [the triage worksheet](triage.md) to separate expected test behavior from observed evidence. Remove the test artifact and retire temporary EC2 resources after review.
+
+## Detection engineering extension
+
+- [Candidate Elastic KQL filters and MITRE ATT&CK mappings](detection-engineering/queries.md)
+- [Offline Python detection logic and six synthetic tests](detection-engineering/test_detections.py)
+- [Automated validation history](https://github.com/Amir-Fadelelsaid/Elastic-Defense-Lab/actions/workflows/detection-check.yml)
+
+Run `python detection-engineering/test_detections.py` from the repository root with Python 3.12. The checks exercise a simplified Python model against synthetic events, not a live Elastic deployment or the KQL engine. The original endpoint investigation is separate from these checks.
